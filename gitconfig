@@ -11,10 +11,11 @@
 [delta]
 	side-by-side = true
 	navigate = true
-	line-numbers = true
+	line-numbers = false
+	light = true
 [pager]
-	branch =
-	diff = delta
+	branch = 
+	diff = delta 
 	show = delta
 [mergetool]
 	keepBackup = false
@@ -24,8 +25,18 @@
 	conflictStyle = zdiff3
 [diff]
 	tool = vimdiff
-	colorMoved = default
+	colorMoved = dimmed-zebra
+	colorMovedWS = ignore-all-space
 	algorithm = histogram
+[color "diff"]
+	oldMoved = bold magenta
+	oldMovedAlternative = bold blue
+	oldMovedDimmed = dim magenta
+	oldMovedAlternativeDimmed = dim blue
+	newMoved = bold cyan
+	newMovedAlternative = bold yellow
+	newMovedDimmed = dim cyan
+	newMovedAlternativeDimmed = dim yellow
 [difftool]
 	prompt = false
 [commit]
